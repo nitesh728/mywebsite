@@ -27,6 +27,7 @@ const CONFIG = {
     "More Fun Arcade Games",
     "Minimal Productivity Tools",
     "Cross-Platform Flutter Utilities"
+    "much more💝"
   ],
 
   // Latest Updates / Changelog
