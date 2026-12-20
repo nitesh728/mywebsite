@@ -75,7 +75,7 @@ const CONFIG = {
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.example.rocketescape"
     },
     {
-      name: "MBBS PYQ",
+      name: "MBBS PYQs",
       description: "Organized past year question papers and quick revision tools for MBBS students.",
       category: "Utilities",
       status: "Available Soon",
