@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="nkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1024" />
+      <stop offset="100%" stop-color="#050714" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bgGrad)" />
+  <rect width="62" height="62" x="1" y="1" rx="13" fill="none" stroke="url(#nkGrad)" stroke-opacity="0.35" stroke-width="1.5" />
+  <path d="M12 48 L18 16 L24 16 L29 36 L34 16 L40 16 L34 48 L28 48 L22 26 L18 48 Z" fill="url(#nkGrad)" />
+  <path d="M40 16 L46 16 L44 30 L54 16 L60 16 L49 31 L56 48 L49 48 L43 34 L41 48 L35 48 Z" fill="url(#nkGrad)" />
+</svg>
